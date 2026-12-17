@@ -1,0 +1,21 @@
+2026-12-17 19:57:02,975 | WARNING | HTTP 503 | attempt=1 | wait=1.28 sec
+2026-12-17 19:57:06,273 | WARNING | HTTP 429 | attempt=2 | wait=2.28 sec
+2026-12-17 19:57:10,574 | INFO | Extracted page=1 | records=20
+2026-12-17 19:57:10,577 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_1.json
+2026-12-17 19:57:12,597 | INFO | Extracted page=2 | records=20
+2026-12-17 19:57:12,599 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_2.json
+2026-12-17 19:57:14,619 | WARNING | HTTP 429 | attempt=1 | wait=2.28 sec
+2026-12-17 19:57:18,937 | WARNING | HTTP 429 | attempt=2 | wait=2.06 sec
+2026-12-17 19:57:23,020 | INFO | Extracted page=3 | records=20
+2026-12-17 19:57:23,023 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_3.json
+2026-12-17 19:57:25,055 | INFO | Extracted page=4 | records=20
+2026-12-17 19:57:25,059 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_4.json
+2026-12-17 19:57:27,091 | INFO | Extracted page=5 | records=20
+2026-12-17 19:57:27,094 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_5.json
+2026-12-17 19:57:29,132 | INFO | Extracted page=6 | records=20
+2026-12-17 19:57:29,134 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_6.json
+2026-12-17 19:57:31,151 | INFO | Extracted page=7 | records=20
+2026-12-17 19:57:31,153 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_7.json
+2026-12-17 19:57:33,189 | INFO | Extracted page=8 | records=4
+2026-12-17 19:57:33,190 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_8.json
+2026-12-17 19:57:33,190 | INFO | Extraction completed | date=2026-11-03 | pages=8 | records=144
