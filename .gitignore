@@ -8,3 +8,4 @@ airflow.db
 config/
 logs/*
 !logs/pipeline.log
+gold/metrics.db
