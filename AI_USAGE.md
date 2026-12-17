@@ -1,0 +1,1 @@
+﻿# Süni İntellektdən İstifadə 90 faiz

@@ -19,3 +19,10 @@
 2026-12-17 19:57:33,189 | INFO | Extracted page=8 | records=4
 2026-12-17 19:57:33,190 | INFO | Bronze saved: C:\DataEngineering\de-w4-2026201119\bronze\2026-11-03\page_8.json
 2026-12-17 19:57:33,190 | INFO | Extraction completed | date=2026-11-03 | pages=8 | records=144
+2026-12-17 20:03:54,714 | INFO | Transform completed | date=2026-11-03 | records=144 | output=C:\DataEngineering\de-w4-2026201119\silver\2026-11-03\readings.parquet
+2026-12-17 20:05:22,620 | INFO | Transform completed | date=2026-11-03 | records=144 | output=C:\DataEngineering\de-w4-2026201119\silver\2026-11-03\readings.parquet
+2026-12-17 20:07:02,186 | INFO | Transform completed | date=2026-11-03 | records=144 | output=C:\DataEngineering\de-w4-2026201119\silver\2026-11-03\readings.parquet
+2026-12-17 20:08:37,579 | INFO | Transform completed | date=2026-11-03 | records=144 | output=C:\DataEngineering\de-w4-2026201119\silver\2026-11-03\readings.parquet
+2026-12-17 20:08:37,685 | INFO | Gold completed | date=2026-11-03 | sensors=6 | output=C:\DataEngineering\de-w4-2026201119\gold\2026-11-03\daily_sensor_metrics.parquet
+2026-12-17 20:14:11,010 | INFO | Load completed | date=2026-11-03 | records=6 | before=0 | after=6
+2026-12-17 20:15:28,846 | INFO | Load completed | date=2026-11-03 | records=6 | before=6 | after=6
